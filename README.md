@@ -2,11 +2,19 @@
 
 > Página web interactiva y minimalista con estética oscura diseñada como complemento y carta de presentación para mi perfil de **Steam**.
 
+---
+
+## 📸 Vista Previa
+
+![Vista previa de Zaifer](./assets/preview.png)
+
+---
+
 🌐 **Sitio en vivo:** [zaiferofficial.github.io/Zaifer](https://zaiferofficial.github.io/Zaifer/)
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
 * **Pantalla de Entrada (*Click to Enter*):** Pantalla de bienvenida interactiva que desbloquea el contenido y activa la experiencia multimedia.
 * **Identidad Visual Oscura:** Diseño gótico y minimalista pensado para armonizar con el arte y la temática de mi perfil de Steam.
